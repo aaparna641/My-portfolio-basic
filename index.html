@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <style>
+
+      
+
+        body{
+            background-color: black;
+        }
+
+       
+       
+
+        .container1{
+            width: 95%;
+            height: 600px;
+            margin: 30px;
+           background-image: url(diarysog.jpg);
+           position: relative;
+           z-index: 1;
+
+        } 
+        
+        ul{
+         flex-direction: row;
+         position: fixed;
+         top:55px ;
+         left:610px ;
+         z-index:9 ;
+        }
+
+
+
+        .navlink{
+            list-style: none;
+            display: flex;
+            gap:15px;
+        }
+
+        
+
+        .navlink li a{
+            color: black;
+            text-decoration:overline;
+            font-size: 15px;
+            font-weight: 500;
+        
+        }
+        .navlink li a:hover{
+            color: aquamarine;
+        }
+
+        .text{
+            display: inline;
+            font-family:'playfair display',Georgia, 'Times New Roman', Times, serif;
+            font-size: 165px;
+            font-weight: 500;
+
+        }
+
+        .textone{
+            display: inline;
+            color: white;
+            position: absolute;
+            left: 220px;
+            top: 95px;
+            z-index: 2;
+            animation: slide1 1s ease  1 reverse ;
+
+        }
+
+        @keyframes slide1{
+            from{
+                transform: translateX(0px);
+            }
+            to{
+                transform: translateX(40px);
+            }
+        }
+
+        .texttwo{
+            display: inline;
+            color: black;
+            position: absolute;
+            left:635px;
+            top: 95px;
+            z-index: 3;
+            animation:slide2 1s ease  1 reverse ;
+        }
+
+        @keyframes slide2{
+            from{
+                transform: translateX(40px);
+            }
+            to{
+                transform: translateX(0px);
+            }
+        }
+
+        .box2{
+            width: 120px;
+            height: 150px;
+           position: absolute;
+           top: 50px;
+           left: 150px;
+           z-index: 4;
+           background-color: white;
+           transform:  rotateZ(10deg);
+           box-shadow: 4px 3px 3px black;
+        }
+
+        p{  
+            position: absolute;
+            top: 115px;
+            left: 18px;
+            z-index: 5;
+            color: black;
+            border: 2px burlywood;
+        }
+
+        .box2:hover{
+             transform: perspective(650px) rotateY(20deg);
+              }
+
+        .text1{
+            width:200px ;
+            height:30px ;
+            font-size:22px ;
+            font-weight: bold;
+            font-style: oblique;
+        }
+        
+        
+
+        .textthree{
+        color:white;
+        background-color: rgb(16, 113, 113);
+        position: absolute;
+        top:270px ;
+        left: 215px;
+        z-index: 6;
+        transform: rotateZ(-10deg);
+        }
+
+        .box3{
+            width: 140px;
+            height: 175px;
+           position: absolute;
+           top: 425px;
+           left: 825px;
+           z-index: 7;
+           background-color: white;
+           transform: rotateZ(0deg);
+           box-shadow: 3px 3px 3px black;
+        }
+
+        
+        
+
+        .textfour{
+            font-style: oblique;
+            position: absolute;
+            top:-27px;
+            left:17px;
+            color: black;
+            font-size:x-large;
+            font-weight: 600;
+            z-index: 9;
+        }
+
+        .image2{
+            filter: grayscale(100%);
+            position: absolute;
+            z-index: 8;
+            top: 18px;
+            left: 6px;
+        }
+
+        .textfive{
+            font-style: oblique;
+            position: absolute;
+            top:126px;
+            left:20px;
+            color: black;
+            font-size:x-large;
+            font-weight: 600;
+            z-index: 10;
+        }
+
+        .textsix {
+            position: absolute;
+            font-style: italic;
+            z-index: 14;
+            top: 455px;
+            left: 363px;
+            font-size: xx-small;
+            transform: rotateZ(-7deg);
+        }
+      
+        .image3{
+            position: absolute;
+            top: 455px;
+            left: 345px;
+            z-index: 13;
+            transform: rotateZ(-7deg);
+        }
+
+        
+
+        .box5{
+            width: 60px;
+            height: 60px;
+            position: absolute;
+            top: 495px;
+            left: 310px;
+            background-color: white;
+            z-index: 14;
+            transform: rotateZ(5deg);
+        }
+        .image4{
+           position: absolute;
+            top: 4px;
+            left: 4px;
+            z-index: 15;
+    
+        }
+
+        .textseven{
+            position: absolute;
+            top:110px ;
+            left:700px;
+            z-index: 16;
+            color: black;
+        }
+
+         .button1 button{
+            position: absolute;
+            top:230px ;
+            left:850px ;
+            z-index: 17;
+            border-radius: 80px;
+            border:2px solid #561616;
+            box-shadow: 1px 2px 1px black;
+            cursor: pointer;
+            
+        }
+
+        .button:hover{
+            background-color: #561616;
+            color: white;
+        }
+
+        .hook{
+            position: absolute;
+            top: 25px;
+            left: 160px;
+            font-size: xx-large;
+            z-index: 18;
+            transform: rotateZ(30deg);
+
+        }
+
+        @media screen and (max-width: 768px){
+           
+           .container1{ 
+            width: 100%;
+            height: auto;
+        min-height: 100vh;
+        background-image: url(diary1.jpg);
+        background-size: cover;}
+       
+       ul{
+        left:82px;
+        top: 70px;
+        position:fixed ;
+        z-index: 31;
+       }
+
+       .navlink{
+        gap: 6px;
+        z-index: 30;
+        position: fixed;
+       }
+
+       .box2{
+        display: none !important
+       }
+
+       .hook{
+        display: none !important
+       }
+
+       .text{
+        font-size: 125px;
+       
+       }
+
+       .textone{
+        left: 74px;
+        top:250px ;
+        font-size:74px ;
+        color: #000 !important;
+        animation: none !important;
+       }
+
+       .texttwo{
+        left: 214px;
+        top:250px ;
+        font-size:74px ;
+        color: #000 !important;
+        animation: none !important;
+       }
+
+       .textthree{
+        left:63px;
+        top: 305px;
+       }
+
+       .text1{
+        font-size: 17px;
+       }
+
+       .box3{
+        left:200px ;
+        top: 465px;
+        width: 130px;
+        height:160px ;
+       }
+
+       .image2{
+        top: 10px;
+        left: 0px;
+       }
+
+       .textfour{
+        top: -20px;
+        left: 19px;
+        font-size:larger ;
+        font-weight: 700;
+       }
+
+        .textfive{
+        top: 123px;
+        left: 19px;
+        font-size:larger ;
+        font-weight: 700;
+       }
+
+       .textseven {
+        top: 101px;
+        left:151px ;
+       }
+
+       /* .textseven > b{
+        
+        display: none;
+       } */
+
+       .box2{
+        display: none;
+       }
+
+       .box4{
+        display: none;
+       }
+
+        .box5{
+        display: none;
+       }
+
+       .button1 button{
+        top:228px ;
+        left:250px ;
+        border: 4px solid black;
+        box-shadow: 1px 1px 1px black;
+       }
+        }
+
+     
+    
+         .container2{
+            width: 100%;
+            height: auto !important;
+            margin: 25px;
+            min-height: 75vh;
+           background-image: url(background1.jpg);
+           background-size:cover;
+           position: relative;
+           z-index: 19;
+
+        } 
+
+        .section2{
+            display: flex;
+            height:auto;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 100px;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+       
+        .image-section {
+                display: flex;
+                flex: 0 0 200px;
+                position:relative;
+                height: auto;
+                flex-direction: column;
+                width: 300px;
+                flex-shrink: 0; 
+            }
+
+        .image5 {
+             width: 85%;
+             height: auto;
+             margin-top: 40px;
+             align-self: flex-start;
+             position: relative;
+             z-index: 1;
+              }
+
+
+         .image6 {
+                width: 90%;
+                height: auto;
+                align-self: flex-end; 
+                margin-top: -40px; 
+                margin-bottom: -40px; 
+                position: relative;
+                z-index: 30;
+}
+        .image7 {
+               width: 77%;
+               height: auto;
+               margin-top: -45px;
+              align-self: flex-start;
+              filter: grayscale(100%);
+              position: relative;
+              z-index: 1;
+               }
+
+        .section2 > div:last-child {
+                               flex: 1; 
+                               position: relative;
+                               z-index: 20;
+                               align-self: flex-start;
+                               margin-top: 40px;
+                                   } 
+                                   
+        
+        .texteight {
+                  font-style: italic;
+                  font-size: 2rem;
+                  color: #fff;
+                  margin-bottom: 20px;
+                  }
+
+          .textnine {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    line-height: 1.6;
+    color: #fff;
+    font-size: 14px;
+    max-width: 580px;
+    position: relative; 
+    top: auto; 
+    left: auto; 
+}
+         
+        @media (max-width: 768px) {
+  .section2 {
+    flex-direction: column; /* Mobile: Stacks images on top, text on bottom */
+    gap: 30px;
+  }
+
+  .container2{
+    min-height:100vh;
+  }
+  
+  .image-section {
+    width: 80%;
+    flex: none !important;
+    height: auto !important;
+    max-width: 300px;
+    margin: 0 auto; /* Centers the images on mobile */
+  }
+
+  .image7{
+    margin-top: 50px;
+    align-self: center;
+    width: 100%;
+  }
+
+  .image5,.image6{
+    display: none;
+  }
+}
+       
+  
+.container3 {
+    width: 100%; 
+    height: auto;
+    min-height: 80vh;
+    padding: 100px 0; 
+    margin: 30px;
+    background-image: url('background2.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    z-index: 10;
+}
+
+
+div#skills h5 {
+    position: relative;
+    display: block;
+    text-align: center;  
+    width: 100%;
+    margin: 0 auto 50px auto; 
+    font-size: 32px;     
+    font-weight: 700;
+}
+
+
+div#skills .images {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 70px 40px;
+    width: 85%;
+    max-width: 950px;
+    margin: 0 auto;
+    justify-items: center;
+}
+
+.skill1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+
+.skill1 img {
+    height: 85px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0; 
+}
+
+.skill-text {
+    position: relative; 
+    top: auto;
+    left: auto;
+    margin-top: 15px; 
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #000; 
+}
+
+@media screen and (max-width: 768px) {
+    div#skills .images {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 40px 20px; 
+    }
+    .container3{
+        min-height: 100vh;
+    }
+}
+            
+       
+    
+        .container4{
+            width: 100%;
+            height: auto;
+            min-height: 80vh;
+            margin: 30px;
+            padding: 80px 0;
+            background-size: cover;
+           background-image: url(background1.jpg);
+           position: relative;
+        }
+         
+        .container4 h5{
+            position: relative;
+            text-align: center;
+            margin: 0 auto 40px auto;
+            font-family:fantasy;
+            font-size: 2.5rem;
+            font-weight: 500;
+            color:white;
+        }
+         
+         .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 3fr)); 
+    gap: 30px;
+    width: 90%;               
+    max-width: 1000px; 
+    max-height: 100vh;        
+    margin: 0 auto; 
+}
+
+.project-card {
+    background-color: aliceblue;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 4px 3px 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: flex-start;
+    text-align: center;
+    color: black;
+    min-height: 230px; 
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    background-color: #561616;
+    color: white;
+    transform: translateY(-5px);
+}
+
+.project-card img{
+    height: 50px;
+    width: auto;
+    margin-bottom: 15px;
+}
+
+.project-title {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    line-height: 1.3;
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+}
+
+.project-desc {
+    font-size: 11px;
+    line-height: 1.4;
+    margin: 0;
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    max-width: 100% !important;
+}
+
+        @media screen and (max-width: 768px){
+
+            .projects{
+                grid-template-columns: 1fr;
+                gap:40px;
+            }
+
+            
+            
+            .container4{
+                min-height: 150vh;
+            }
+           
+        
+        }
+         
+       
+.container5 {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    padding: 60px ; 
+    background-image: url('background3.jpg');
+    background-size: cover;
+    position: relative;
+    z-index: 20;
+    margin:30px;
+    align-items: center; 
+}
+
+
+.container5 h3 {
+    font-family: cursive;
+    font-size: 40px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+
+.folding {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 300px; 
+    width: 100%;
+    max-width: 1100px;
+}
+
+
+.box6 {
+    width: 100%;
+    max-width: 480px;
+    height: 445px; 
+    background: #561616;
+    position: relative; 
+    border-radius: 10px;
+    padding: 40px; 
+    filter: drop-shadow(2px 2px 2px black);
+}
+
+
+.box7 {
+    width: 125px;
+    height: 125px;
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    background-color: rgb(120, 66, 66);
+    z-index: 26;
+    transform: rotateZ(-13deg);
+    filter: drop-shadow(2px 2px 2px black);
+    animation: slide5 1s ease-in-out infinite alternate;
+}
+
+.box7 img {
+    width: 90% !important;
+    height: 90% !important;
+    margin: 7px;
+    object-fit: cover !important;
+}
+
+@keyframes slide5 {
+    from { transform: translateX(0px) rotateX(0deg); }
+    to { transform: translateX(20px) rotateX(13deg); }
+}
+
+
+.contact-form {
+    display: flex;
+    flex-direction: column; 
+    gap: 6px;              
+    width: 100%;
+    position: relative;
+    left:0px;
+    top:43px;
+    z-index: 30;
+}
+
+.detail {
+    display: flex;
+    flex-direction: column; 
+    gap: 8px; 
+} 
+
+.detail label {
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.detail input, 
+.detail textarea {
+    width: 100%;       
+    padding: 12px 10px;
+    border: none;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-family: inherit;
+}
+
+.detail textarea {
+    height: 120px;
+    resize: vertical;  
+} 
+
+.button2 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.button2 button {
+    padding: 12px 35px;
+    border-radius: 40px;
+    border: 2px solid white;
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.button2 button:hover {
+    background-color: white;
+    color: #561616;
+}
+
+
+.socialmedia {
+    display: flex;
+    flex-direction: column; 
+    gap: 30px; 
+}  
+
+.socialmedia img {
+    width: 60px !important;
+    height: 60px !important;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.socialmedia img:hover {
+    transform: scale(1.15); 
+}
+
+
+@media screen and (max-width: 768px) {
+    .folding {
+        flex-direction: column;
+        align-items: center;
+        gap: 80px;
+    }
+
+    .container5{
+        padding: 0;
+    }
+
+    .box7{
+        display: none !important;
+    }
+
+    .socialmedia {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .box6{
+        width: 70%;
+        height: 425px;
+        padding: 40px;
+    }
+}
+
+                       
+        
+             .container6{
+            width: 100%;
+            height: auto;
+            min-height: 80vh;
+            margin: 30px;
+           background-image: url(background1.jpg);
+           }
+           
+           .container6 .last{
+                    position: relative;
+                    top: 300px;
+                    left: 50px;
+                    color: white;
+                    font-size: 60px;
+                    font-style: italic;
+           }
+
+            .container6 .last1 {
+                   position: relative;
+                    top:230px ;
+                    left: 60px;
+                   color: white;
+                    font-style: italic;
+                   
+           }
+
+           .container6 a{
+            color: aliceblue;
+           }
+
+            @media screen and (max-width: 768px){
+             .container6 .last{
+                font-size: 50px;
+             }
+
+             .container6 .last1{
+                font-size: 18px;
+             }
+        }
+          
+
+          
+          
+    </style>
+
+   </head>
+<body> 
+
+    <div class="container1">
+        
+
+        <nav class="navbar">
+        <ul class="navlink">
+            <li> <a href="#home"> Home</a></li>
+            <li> <a href="#aboutme"> About me</a></li>
+            <li> <a href="#skills"> Skills</a></li>
+            <li> <a href="#projects"> Projects</a></li>
+            <li> <a href="#contactme"> Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <div class="text">
+        <p class="textone"> port</p>
+        <p class="texttwo"> folio</p>
+    </div>
+    <div class="box2">
+        <div class="hook1"></div>
+        <img src="aparna1.jpg" alt="aparna" height="130px" width="120px" class="imag1">
+        <p> call me apsss!!!</p>
+    </div>
+    <div class="text1">
+        <p class="textthree"> FRONTEND DEVELOPER</p>
+    </div>
+    <div class="box3">
+         <div icon2="hook2">  </div>
+        <p class="textfour"> Full stack
+        </p>
+        <img src="aparna3.jpg" alt="aparna" height="140px" width="130px" class="image2">
+        <p class="textfive">Developer</p>
+
+    </div>
+
+    <div class="box4">
+       <img src="page.jpg" alt="page" height="80px" width="120px" class="image3">
+       <p class="textsix"> <q>Building innovative web <br/>solutions with python <br/>
+        and modern <br/>full-stack technologies</q></p>
+      <div class="box5"> <img src="folding.png" alt="folding" height="50px" width="50px" class="image4"></div>
+    </div>
+    <div class="textseven">
+        <h3> <b>HELLO I'm Aparna</b></h3>
+        <b>"Hi, I'm 
+        <br/> training to become a  <br/> Python Full-Stack Developer.</b></div>
+      <div class="button1"> <a href="#contactme"> <button><b>Say Hii!</b></button></a>
+
+    </div>
+
+    <div class="hook"> 📎
+
+    </div>
+    </div>
+
+    <div class="container2" id="aboutme">
+         <div class="section2">
+        <div class="image-section">
+
+            <img src="aparna5.jpg" alt="aparna" class="image5">
+            <img src="aparna6.jpg" alt="aparna" class="image6">
+            <img src="aparna4.jpg" alt="aparna" class="image7" title="itss me">
+
+        </div>
+        
+        <div class="greetings">
+            <div>
+            <h2 class="texteight"> Aparna Amritha Rajan</h2>
+            </div>
+           <div class="nine"> <p class="textnine"> An M.Sc. Mathematics graduate with a strong analytical mindset
+                and a growing passion for software development. I am currently
+                learning Python Full Stack Development and building responsive
+                web applications using HTML and CSS, while continuously
+                improving my skills in Python, JavaScript, SQL, and backend technologies.<br/><br/>
+
+                I enjoy solving real-world problems through code and creating clean,
+                responsive, and user-friendly web interfaces. As part of my learning journey,
+                I am actively developing personal projects and building a professional
+                portfolio to strengthen my practical knowledge and showcase my progress.<br/><br/>
+
+                I am a quick learner who is eager to explore new technologies and continuously
+                improve my technical skills. My goal is to begin my career as a Python Full
+                Stack Developer, contribute to meaningful projects, and grow into a 
+                software professional who delivers reliable and efficient solutions.</p>
+                </div>
+        </div>
+    
+       
+        </div>
+    </div>
+    <div  class="container3" id="skills">
+        
+       
+    <h5> Skills </h5>
+    <div class="images">
+        <div class="skill1">
+          <img src="html.png" alt="html" >
+          <p class="skill-text"> HTML<br/>(structure)</p>
+        </div>
+        <div class="skill1">
+          <img src="css-3.png" alt="css" >
+          <p class ="skill-text"> CSS <br/>(styling)</p>    
+        </div>
+
+        <div class="skill1">
+            <img src="java-script.png" alt="java" >
+            <p class="skill-text"> JavaScript <br/> (make functional)</p>
+        </div>
+
+        <div class="skill1">
+            <img src="python.png" alt="python" >
+            <p class="skill-text"> python <br/> (back-end)</p>
+        </div>
+
+         <div class="skill1">
+            <img src="sql-server.png" alt="sql" >
+            <p class="skill-text">  SQL<br/> (database)</p>
+        </div>
+
+        <div class="skill1">
+            <img src="library.png" alt="library" >
+            <p class="skill-text">  REACT.JS <br/> (attractive front-end)</p>
+        </div>
+
+        <div class="skill1">
+            <img src="django.png" alt="django">
+            <p class="skill-text">  Django<br/> (Backend)</p>
+        </div>
+
+    </div>
+  
+    </div>
+
+    <div class="container4" id="projects">
+       
+     <h5> Projects. </h5>
+     
+     <div class="projects">
+            <div class="project-card">
+             <img src="face-scanner.png" alt="face" class="project-icon" >
+             <h4 class="project-title"> Face recognition using Eigenfaces</h4>
+             <p class="project-desc"> <strong>Technologies:</strong> Python, PCA, OpenCV, NumPy
+              Developed a face recognition system using the Eigenfaces
+               method based on Principal Component Analysis (PCA)
+                for facial feature extraction and identification.</p>
+            </div>
+
+             <div class="project-card">
+             <img src="excel.png" alt="excel" class="project-icon" >
+             <h4 class="project-title"> Excel data analysis Dashboard </h4>
+             <p class= "project-desc"><strong>Technologies: </strong>Microsoft Excel, Pivot Tables,
+                 Charts.
+               Analyzed datasets using Excel and created interactive
+               charts and dashboards to identify trends
+                and support data-driven decision-making. </p>
+            </div>
+             <div class="project-card">
+             <img src="coming-soon.png" alt="comingsoon" class="project-icon">
+             <h4 class="project-title">Coming Soon!!!!!!🤖</h4>
+            </div>
+     </div>
+    </div>
+
+    <div class="container5" id="contactme">
+       
+        <h3>Contact Me!</h3>
+
+        <div class="folding">
+        <div class="box6">
+             <div class="box7"> 
+                <img src="folding.png" alt="folding"  class="folding-img"></div>
+            
+    
+             <form class="contact-form">
+                      <div class="detail">
+                      <label >Name</label>
+                      <input type="text"  name="name4" required>
+                      </div>
+  
+                      <div class="detail">
+                      <label >Phone No</label>
+                      <input type="number" name="number" required>
+                      </div>
+  
+                      <div class="detail">
+                      <label for="email">Email Address</label>
+                      <input type="email" name="email"  id="email" required>
+                     </div>
+  
+                      <div class="detail">
+                      <label for="message">Message</label>
+                      <textarea  name="message"></textarea>
+                      </div>
+                      
+                      <div class="button2"> <button><b>Submit👀</b></button></div>
+                    </form>
+        
+        </div>
+        
+        <div class="socialmedia">
+          <div><a href="tel:8078847990" target="_top">
+         <img src="call.png" alt="call" class="social-icon"></a></div>
+          <div><a href="mailto:aaparna641@gmail.com" target="_top">
+         <img src="mail.png" alt="mail"  class="social-icon" ></a></div>
+          <div><a href="tel:8078847990" target="_blank">
+        <img src="call.png" alt="message"  class="social-icon"></a></div>
+          <div><a href="https://www.instagram.com/_apar_na_x/" target="_blank">
+         <img src="instagram1.png" alt="instagram" class="social-icon" ></a></div>
+
+        </div>
+</div>
+    </div>
+
+
+    <div class="container6" >
+        
+      <p class="last"> Thankyouuuu!</p>
+      <p class="last1"><a href="mailto:aaparna641@gmail.com" target="_blank"> aaparna641@gmail.com </a> </p>
+
+    </div>
+</body>
+</html>
